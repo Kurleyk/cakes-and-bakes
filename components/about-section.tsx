@@ -13,7 +13,7 @@ export function AboutSection() {
         <div className="relative order-2 md:order-1">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-border">
             <Image
-              src="/images/baker.png"
+              src="/clients/cakes_and_bakes/images/baker.png"
               alt="Amandine, the baker behind Cakes and Bakes, holding a finished custom cake"
               fill
               sizes="(max-width: 768px) 100vw, 45vw"

@@ -55,7 +55,7 @@ export function HeroSection() {
         <div className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-border bg-card shadow-xl shadow-primary/5">
             <Image
-              src="/images/hero-cake.png"
+              src="/clients/cakes_and_bakes/images/hero-cake.png"
               alt="An elegant multi-tier custom cake decorated with fresh berries and edible flowers"
               fill
               priority
